@@ -4,8 +4,9 @@ The named places and the cities of **Ivory Coast** (CI), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 52,117 places in 5 part(s) of this repository
-- 11,639 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 94,044 places in 8 part(s) of this repository
+- 11,652 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 8,305 transport stops and 1,257 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **29 cities**, **156 towns** and 11,454 smaller settlements, 11,639 rows in all:
+The cities and towns this repository names — **29 cities**, **156 towns** and 11,467 smaller settlements, 11,652 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -178,10 +179,10 @@ The cities and towns this repository names — **29 cities**, **156 towns** and 
 | Séitifla | town | 7.4404 | -6.7182 |
 | Taabo | town | 6.2669 | -5.0700 |
 | Tabou | town | 4.4163 | -7.3559 |
-| Tafiré | town | 9.0637 | -5.1646 |
+| Tafiré | town | 9.0661 | -5.1647 |
 | Tafiré | town | 9.0715 | -5.1638 |
-| Tafiré | town | 9.0809 | -5.1672 |
-| Tafiré | town | 9.0817 | -5.1548 |
+| Tafiré | town | 9.0805 | -5.1689 |
+| Tafiré | town | 9.0835 | -5.1542 |
 | Tanda | town | 7.8037 | -3.1673 |
 | Taï | town | 5.8755 | -7.4563 |
 | Tengréla | town | 10.4808 | -6.4084 |
